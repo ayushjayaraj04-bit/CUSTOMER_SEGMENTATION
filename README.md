@@ -53,30 +53,8 @@ E-commerce customer behavior analysis
 Banking/finance customer grouping
 Identifying high-value customers
 Market segmentation studies
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-1.
-2.
-3.
-4.
-•
-•
-•
-•
-2
+
  File Structure
 ├── Customersegmentation.ipynb
 └── README.md
  Contributions
-
-MIT License
-If you want, I can add: - Cluster comparison tables - PCA dimensionality reduction - Enhanced
-visualizations - Real-world interpretation of each segment
